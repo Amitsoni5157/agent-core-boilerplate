@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments and Virtual Venversus
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data outputs/logs
+*.txt
+*.log
+local_storage/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Ignore all automatic backup files
+*.bak
