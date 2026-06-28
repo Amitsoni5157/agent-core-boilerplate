@@ -17,3 +17,4 @@ my_agent_project/
     ├── tools/               # Isolated structured tools interface
     ├── memory/              # Local file-system session database trackers
     └── utils/               # Centralized enterprise logging engine
+# agent-core-boilerplate
